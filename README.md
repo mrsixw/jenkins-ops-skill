@@ -52,7 +52,7 @@ Keep credentials in runtime-managed configuration or environment variables. Neve
 
 ## License
 
-Licensed under the [Apache License 2.0][license].
+Licensed under the [MIT Licence][license].
 
 ---
 
